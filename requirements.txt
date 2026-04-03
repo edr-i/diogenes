@@ -1,0 +1,17 @@
+bibtexparser==1.4.4
+certifi==2026.2.25
+cffi==2.0.0
+charset-normalizer==3.4.7
+cryptography==46.0.6
+ftfy==6.3.1
+idna==3.11
+pdfminer.six==20251230
+pdfplumber==0.11.9
+pillow==12.2.0
+pycparser==3.0
+pyparsing==3.3.2
+pypdfium2==5.6.0
+RapidFuzz==3.14.3
+requests==2.33.1
+urllib3==2.6.3
+wcwidth==0.6.0
